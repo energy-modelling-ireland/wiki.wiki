@@ -1,0 +1,3 @@
+Codema
+------
+Rowan Molony is working as an Energy System Modeller on the [Dublin Region Energy Masterplan Project](https://www.codema.ie/projects/local-projects/dublin-region-energy-master-plan/) at [Codema - Dublin's Energy Agency](https://www.codema.ie).  He holds an undergraduate and a masters degree in Mechanical & Manufacturing Engineering at TCD where he completed his masters thesis "Modelling the Irish Energy System to Evaluate Potential Energy System Pathways".  All of the source code and data being used in the Masterplan project is available at the [codema-dev Github](https://github.com/codema-dev).
