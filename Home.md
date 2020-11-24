@@ -34,27 +34,27 @@ __Want to contribute through Github instead?__ Please follow the [`how-to-contri
 
 Special thanks to researchers at:
 
-<a href="https://www.codema.ie/">
-  <img src="https://github.com/energy-modelling-ireland/energy-data-sources/images/logos/codema.png" height="40">
+<a href="https://messo.cit.ie/">
+  <img src="https://github.com/energy-modelling-ireland/energy-data-sources/blob/master/images/logos/cit.png" height="40">
 </a>
 &emsp;
-<a href="https://messo.cit.ie/">
-  <img src="https://github.com/energy-modelling-ireland/energy-data-sources/tree/master/images/logos/cit.png" height="40">
+<a href="https://www.codema.ie/">
+  <img src="https://github.com/energy-modelling-ireland/energy-data-sources/blob/master/images/logos/codema.png" height="40">
 </a>
 &emsp;
 <a href="http://www.nuigalway.ie/">
-  <img src="https://github.com/energy-modelling-ireland/energy-data-sources/tree/master/images/logos/nuigalway.png" height="30">
+  <img src="https://github.com/energy-modelling-ireland/energy-data-sources/blob/master/images/logos/nuigalway.png" height="30">
 </a>
 &emsp;
 <a href="https://www.tudublin.ie/">
-  <img src="https://github.com/energy-modelling-ireland/energy-data-sources/tree/master/images/logos/tudublin.png" height="45">
+  <img src="https://github.com/energy-modelling-ireland/energy-data-sources/blob/master/images/logos/tudublin.png" height="45">
 </a>
 &emsp;
 <a href="https://www.ucc.ie/en/">
-  <img src="https://github.com/energy-modelling-ireland/energy-data-sources/tree/master/images/logos/ucc.png" height="30">
+  <img src="https://github.com/energy-modelling-ireland/energy-data-sources/blob/master/images/logos/ucc.png" height="30">
 </a>
 &emsp;
 <a href="https://www.ucd.ie/">
-  <img src="https://github.com/energy-modelling-ireland/energy-data-sources/tree/master/images/logos/ucd.png" height="50">
+  <img src="https://github.com/energy-modelling-ireland/energy-data-sources/blob/master/images/logos/ucd.png" height="50">
 </a>
 &emsp;
