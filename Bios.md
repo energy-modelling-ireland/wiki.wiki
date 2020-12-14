@@ -2,8 +2,8 @@ Codema
 ------
 <table>
   <tr>
-    <td>
-      <img src="https://github.com/energy-modelling-ireland/energy-data-sources/blob/master/images/bios/rowan-molony.png" style="min-width:400">
+    <td width="250">
+      <img src="https://github.com/energy-modelling-ireland/energy-data-sources/blob/master/images/bios/rowan-molony.png">
     </td>
     <td>
       Rowan Molony is an Energy System Modeller at <a href="https://www.codema.ie">Codema - Dublin's Energy Agency</a> where he is working on the open-source SEAI RD&D funded <a href="https://www.codema.ie/projects/local-projects/dublin-region-energy-master-plan/">Dublin Region Energy Masterplan Project</a>.  See the <a href="https://github.com/codema-dev">codema-dev</a> Github account to access all of the software being developed as part of this project.
@@ -23,8 +23,8 @@ University College Cork (UCC)
 -----------------------------
 <table>
   <tr>
-    <td>
-      <img src="https://github.com/energy-modelling-ireland/energy-data-sources/blob/master/images/bios/tomas-mac-uidhir.jpeg" style="min-width:500">
+    <td width="250">
+      <img src="https://github.com/energy-modelling-ireland/energy-data-sources/blob/master/images/bios/tomas-mac-uidhir.jpeg">
     </td>
     <td>
       Tomás Mac Uidhir is a postdoctoral researcher in MaREI and is located in the Environmental Research Institute in UCC. Tomás is an expert developer of the Low Emissions Analysis Platform (LEAP) energy system model for Ireland. He is interested in developing simulation models which provide insights into policy implementation pathways.
