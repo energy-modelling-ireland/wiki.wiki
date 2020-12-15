@@ -1,4 +1,11 @@
-This repository contains links to a collection of energy-related data sources and publications for Ireland.
+This repository contains Irish energy-related:
+- Data sources
+- Publications
+- Models
+- Useful resources
+- Slack channel
+
+---
 
 > See the [Data Wishlist](#data-wishlist) for a list of data sources that we would love but do not yet have!
 
@@ -18,9 +25,7 @@ Publication (in Harvard referencing style)
 
 > If there is currently no URL link to your data source please upload your data to [`Zenodo`](https://zenodo.org) and link the `Zenodo` page.
 
-
 ---
-
 
 Special thanks to researchers at:
 
@@ -48,3 +53,18 @@ Special thanks to researchers at:
   <img src="https://github.com/energy-modelling-ireland/energy-data-sources/blob/master/images/logos/ucd.png" height="50">
 </a>
 &emsp;
+
+---
+
+<table>
+  <tr>
+    <td>
+      <a href="https://join.slack.com/t/energymodelli-0au8022/shared_invite/zt-k3wkbgvm-NNEHZGX4fHPmBjViDvKAKg">
+        <img src="https://img.shields.io/badge/Slack%20-%234f0599.svg?&style=for-the-badge&logo=slack&logoColor=white"/>
+      </a>
+    </td>
+    <td>
+      Join our Slack to chat about Irish energy modelling, ask questions, and share tips.
+    </td>
+  </tr>
+
