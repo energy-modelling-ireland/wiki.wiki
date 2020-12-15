@@ -1,9 +1,11 @@
-This repository contains Irish energy-related:
+This repository contains **Irish energy-related**:
 - Data sources
 - Publications
 - Models
 - Useful resources
 - Slack channel
+
+For a detailed list of open **international projects** sustaining stable climate, energy supply and vital natural resources see [open-sustainable-technology](https://github.com/protontypes/open-sustainable-technology).  Includes electricity, heat, transport, urban models and consumption, emissions, climate data etc.
 
 ---
 
