@@ -3,7 +3,7 @@ This repository contains **Irish energy-related**:
 - Publications
 - Models
 - Useful resources
-- Slack channel
+- [Slack channel](https://join.slack.com/t/energymodelli-0au8022/shared_invite/zt-k3wkbgvm-NNEHZGX4fHPmBjViDvKAKg)
 
 For a detailed list of open **international projects** sustaining stable climate, energy supply and vital natural resources see [open-sustainable-technology](https://github.com/protontypes/open-sustainable-technology).  Includes electricity, heat, transport, urban models and consumption, emissions, climate data etc.
 
@@ -69,4 +69,4 @@ Special thanks to researchers at:
       Join our Slack to chat about Irish energy modelling, ask questions, and share tips.
     </td>
   </tr>
-
+</table>
