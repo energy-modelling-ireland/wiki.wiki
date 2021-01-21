@@ -12,6 +12,7 @@
 ESB
 ---
 - [Publications](https://www.esbnetworks.ie/tns/publications/-in-category/categories/publications/freedom-of-information)
+    - [`38kV & 110kV Station Special Load Readings 2019/2020` **in xlsx format**](https://zenodo.org/record/4446588)
     - `38kV & 110kV Station Special Load Readings 2018/2019` for winter valley/peak and summer valley/peak power readings and related capacities.
     - `Distribution System Security and  Planning Standards`
     - `Non-Wires Alternative to Network Development`
