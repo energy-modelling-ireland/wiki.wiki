@@ -1,13 +1,23 @@
+<table>
+  <tr>
+    <td>
+      <a href="https://gitter.im/energy-modelling-ireland/wiki?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge">
+        <img src="https://badges.gitter.im/energy-modelling-ireland/wiki.svg"/>
+      </a>
+    </td>
+    <td>
+      Join our Gitter to chat about sources, ask questions, and share tips.
+    </td>
+  </tr>
+</table>
+
 This repository contains **Irish energy-related**:
 - Data sources
 - Publications
 - Models
 - Useful resources
-- [Slack channel](https://join.slack.com/t/energymodelli-0au8022/shared_invite/zt-k3wkbgvm-NNEHZGX4fHPmBjViDvKAKg)
 
 For a detailed list of open **international projects** sustaining stable climate, energy supply and vital natural resources see [open-sustainable-technology](https://github.com/protontypes/open-sustainable-technology).  Includes electricity, heat, transport, urban models and consumption, emissions, climate data etc.
-
----
 
 > See the [Data Wishlist](#data-wishlist) for a list of data sources that we would love but do not yet have!
 
@@ -55,18 +65,3 @@ Special thanks to researchers at:
   <img src="https://github.com/energy-modelling-ireland/energy-data-sources/blob/master/images/logos/ucd.png" height="50">
 </a>
 &emsp;
-
----
-
-<table>
-  <tr>
-    <td>
-      <a href="https://join.slack.com/t/energymodelli-0au8022/shared_invite/zt-k3wkbgvm-NNEHZGX4fHPmBjViDvKAKg">
-        <img src="https://img.shields.io/badge/Slack%20-%234f0599.svg?&style=for-the-badge&logo=slack&logoColor=white"/>
-      </a>
-    </td>
-    <td>
-      Join our Slack to chat about Irish energy modelling, ask questions, and share tips.
-    </td>
-  </tr>
-</table>
