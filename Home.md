@@ -15,27 +15,33 @@ This repository contains **Irish energy-related**:
 - Data sources
 - Publications
 - Models
-- Useful resources
-
-For a detailed list of open **international projects** sustaining stable climate, energy supply and vital natural resources see [open-sustainable-technology](https://github.com/protontypes/open-sustainable-technology).  Includes electricity, heat, transport, urban models and consumption, emissions, climate data etc.
+- Tools
+- Other ... anything that might be useful to the energy modelling community (Gitter)
 
 > See the [Data Wishlist](#data-wishlist) for a list of data sources that we would love but do not yet have!
 
-__Have a new data source or publication to add or found a broken link?__ Great! Please email us at `energy-modelling-ireland-admin@googlegroups.com` with:
+> For a detailed list of open-source **international projects** see [open-sustainable-technology](https://github.com/protontypes/open-sustainable-technology) which includes modelling tools (electricity, heat, transport, urban) and data (consumption, emissions, climate etc.)
 
+____ 
+
+*Have a new data source or publication to add, found a broken link or **want editing access?***
+
+- Email us at `energy-modelling-ireland-admin@googlegroups.com` with:
+
+**Data/Model/Tool:**
 ```
-Name of source:  
+Name of resource:  
 Short description:  
-URL link to source:  
+URL link to resource:  
 ```
 
-and/or
+> If there is currently no URL link to your data source please upload your data to [`Zenodo`](https://zenodo.org) and link the [`Zenodo`](https://zenodo.org) page.
 
-```
-Publication (in Harvard referencing style)
-```
 
-> If there is currently no URL link to your data source please upload your data to [`Zenodo`](https://zenodo.org) and link the `Zenodo` page.
+**Publication:**
+```
+Reference (in Harvard citation format)
+```
 
 ---
 
