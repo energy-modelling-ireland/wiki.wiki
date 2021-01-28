@@ -26,6 +26,8 @@
 
 - [data.gov.ie](https://data.gov.ie/) - Irish Public Sector data in open, free and reusable formats.
 
+- [gov.ie](https://www.gov.ie/en/publications/) - publications from government departments and agencies, including news, press releases, reports, and Freedom of Information responses. Includes: Energy Performance of Buildings Directive 2010/31/EU (EPBD), latest standards energy efficiency standards for new dwellings, Cost Optimal Residential Report Ireland 2018
+
 - [Irish Social Science Data Archive (ISSDA)](https://www.ucd.ie/issda/data/) - "Ireland’s leading centre for quantitative data acquisition, preservation, and dissemination. Based at UCD Library, its mission is to ensure wide access to quantitative datasets in the social sciences, and to advance the promotion of international comparative studies of the Irish economy and Irish society."
 
 - [Ordinance Survey Ireland (OSI)](https://data-osi.opendata.arcgis.com/) - includes: boundaries, nature & environment, placenames, built environment, transportation & travel, water & hydrography, adminstrative,
