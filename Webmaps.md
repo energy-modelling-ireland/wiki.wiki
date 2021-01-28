@@ -6,4 +6,4 @@
 
 - [ESB Electric Vehicle Charge Point Map](https://esb.ie/ecars/charge-point-map)
 
-- (SEAI BER Map)[https://www.seai.ie/technologies/seai-maps/ber-map/] - gives access to building energy information on dwelling clusters within Ireland.
+- [SEAI BER Map](https://www.seai.ie/technologies/seai-maps/ber-map/) - gives access to building energy information on dwelling clusters within Ireland.
