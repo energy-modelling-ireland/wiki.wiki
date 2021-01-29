@@ -1,47 +1,19 @@
-<table>
-  <tr>
-    <td>
-      <a href="https://gitter.im/energy-modelling-ireland/wiki?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge">
-        <img src="https://badges.gitter.im/energy-modelling-ireland/wiki.svg"/>
-      </a>
-    </td>
-    <td>
-      Join our Gitter to chat about sources, ask questions, and share tips.
-    </td>
-  </tr>
-</table>
+This repository contains actively maintained listings of Irish energy-related resources including:
 
-This repository contains **Irish energy-related**:
-- Data sources
-- Publications
-- Models
-- Tools
-- Other ... anything that might be useful to the energy modelling community (Gitter)
+- [Data Sources](https://github.com/energy-modelling-ireland/ireland-energy-wiki/wiki/Data-Sources)
+- [Models](https://github.com/energy-modelling-ireland/ireland-energy-wiki/wiki/Models)
+- [Publications](https://github.com/energy-modelling-ireland/ireland-energy-wiki/wiki/Publications)
+- [Tools](https://github.com/energy-modelling-ireland/ireland-energy-wiki/wiki/Tools)
 
-> See the [Data Wishlist](#data-wishlist) for a list of data sources that we would love but do not yet have!
+Your [contribution](https://github.com/energy-modelling-ireland/ireland-energy-wiki/wiki/Contributing-Guide) is necessary to keep these lists alive, increase the quality and to expand them.
 
-> For a detailed list of open-source **international projects** see [open-sustainable-technology](https://github.com/protontypes/open-sustainable-technology) which includes modelling tools (electricity, heat, transport, urban) and data (consumption, emissions, climate etc.)
+To get in touch with the [team](https://github.com/energy-modelling-ireland/ireland-energy-wiki/wiki/Bios) click:
 
-____ 
+[![](https://badgen.net/badge/icon/Community%20Chat/green?icon=gitter&label&scale=1.5)](https://gitter.im/energy-modelling-ireland/wiki?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&scale=1.5)
 
-*Have a new data source or publication to add, found a broken link or **want editing access?***
+> See the [Data Wishlist](https://github.com/energy-modelling-ireland/ireland-energy-wiki/wiki/Data-Wishlist) for a list of data sources that we would love but do not yet have!
 
-- Email us at `energy-modelling-ireland-admin@googlegroups.com` with:
-
-**Data/Model/Tool:**
-```
-Name of resource:  
-Short description:  
-URL link to resource:  
-```
-
-> If there is currently no URL link to your data source please upload your data to [`Zenodo`](https://zenodo.org) and link the [`Zenodo`](https://zenodo.org) page.
-
-
-**Publication:**
-```
-Reference (in Harvard citation format)
-```
+> For a detailed, actively maintained list of open-source **international projects** see [open-sustainable-technology](https://github.com/protontypes/open-sustainable-technology) which includes modelling tools (electricity, heat, transport, urban) and data (consumption, emissions, climate etc.)
 
 ---
 
